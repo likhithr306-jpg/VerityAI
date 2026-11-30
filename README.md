@@ -73,7 +73,9 @@ For a deployed environment, set a unique `AUTH_SECRET`, configure `CORS_ORIGINS`
 
 ### Public demo deployment
 
-The repository includes a Dockerfile and Render Blueprint. Use **[Deploy VerityAI to Render](https://render.com/deploy?repo=https://github.com/likhithr306-jpg/VerityAI)** or sign in to Render and choose **New + → Blueprint**. Render will build the frontend and API into one service and generate an `AUTH_SECRET`. A Render account and confirmation of its deployment terms are required; this repository does not contain a hosted service URL yet. The free Render filesystem is ephemeral, so its SQLite data may reset when the service is replaced; use a persistent disk/database if you need durable hosted reports. The local SQLite database remains persistent across local restarts.
+**Live demo:** [verityai-demo.onrender.com](https://verityai-demo.onrender.com)
+
+The repository includes a Dockerfile and Render Blueprint. To manage or redeploy it, open **[Deploy VerityAI to Render](https://render.com/deploy?repo=https://github.com/likhithr306-jpg/VerityAI)** or select **New + → Blueprint** in Render. The free Render instance can spin down when idle, which may delay its first response. Its filesystem is ephemeral, so SQLite data may reset when the service is replaced; use a persistent disk/database if you need durable hosted reports. The local SQLite database remains persistent across local restarts.
 
 ## Safe URL fetching
 
