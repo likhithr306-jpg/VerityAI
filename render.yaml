@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: verityai-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////app/backend/verityai.db
